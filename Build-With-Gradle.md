@@ -7,7 +7,7 @@
 
 - Make sure [Java 17][jdk] is installed on your computer
 
-1. Git clone the project: `git clone -b mixin-rewrite https://github.com/W-OVERFLOW/WeatherChanger`
+1. Git clone the project: `git clone -b 2.x https://github.com/W-OVERFLOW/WeatherChanger`
 2. Run:
   - Unix in Terminal:
      
